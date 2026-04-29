@@ -1,0 +1,20 @@
+Repository Size Limits by Platform,,
+,,
+Limit Type,Size,Behaviour
+Recommended max repo size,1 GB,GitHub may email you asking to reduce it 1
+Strongly recommended max,5 GB,"Beyond this, GitHub may take corrective action 1"
+Hard repo limit,~100 GB,GitHub contacts you before enforcing 6
+Per-file warning,50 MiB,"Git warns you, but push still succeeds 1"
+Per-file hard block,100 MiB,Push is rejected outright 1
+Browser upload limit,25 MiB,Only applies to web UI uploads 1
+Git LFS per-file limit,5 GB,For large files tracked via LFS 7
+Release asset upload,2 GB,For distributing large binaries via Releases 4
+Free plan total workspace storage,1 GB,Across all repos in the workspace 2
+Soft warning threshold,2 GB,Notification sent at this point 2
+Hard repo limit,4 GB,Pushing is disabled; Premium users can request more 2
+Max file upload,1 GB,Per file 2
+Max push size,3.5 GB,Per push operation 2
+Max .zip download,2 GB,For archive downloads 2
+Free tier per project,10 GiB,Includes repo + LFS 3
+Premium/Ultimate tier per project,500 GiB,Includes repo + LFS 3
+Self-hosted GitLab,Unlimited (default),Admin can set a custom limit 5

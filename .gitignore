@@ -1,0 +1,4 @@
+.DS_Store
+VeryMysteriousContentTrustMeBro/
+Videos/*.mp4
+!Videos/*_compressed.mp4
